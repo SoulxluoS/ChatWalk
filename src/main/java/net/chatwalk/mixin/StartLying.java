@@ -10,7 +10,7 @@ import static net.chatwalk.LiterallyJustOneBoolean.LieAboutMovingForward;
 
 @Mixin(value = Minecraft.class, priority = 1500)
 public abstract class StartLying {
-	@Inject(method = "handleKeybinds", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/Minecraft;openChatScreen(Ljava/lang/String;)V"))
+	@Inject(method = "handleKeybinds", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/Minecraft;openChatScreen(Lnet/minecraft/client/gui/components/ChatComponent$ChatMethod;)V"))
 	void moveChatBoi(CallbackInfo ci) {
 		// if the player is holding W
 		if (Minecraft.getInstance().options.keyUp.isDown()) {

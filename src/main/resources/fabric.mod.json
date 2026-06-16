@@ -21,8 +21,8 @@
   "mixins": [ "chatwalk.mixins.json" ],
 
   "depends": {
-    "fabricloader": ">=0.14.11",
-    "minecraft": ">=1.21.4",
+    "fabricloader": "*",
+    "minecraft": ">1.21.8",
     "java": ">=21"
   }
 }
