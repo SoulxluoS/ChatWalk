@@ -1,5 +1,5 @@
 package net.chatwalk;
 
 public class LiterallyJustOneBoolean {
-	public static boolean LieAboutMovingForward = false;
+    public static boolean LieAboutMovingForward = false;
 }
